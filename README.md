@@ -203,3 +203,28 @@ This is where you calibrate the YAW, Throttle, Pitch and Roll.
 - Always secure wiring with grommets & straps  
 - Verify polarity before powering  
 - Perform first test with props *removed*
+
+## Some Images while working on it
+
+<img width="1823" height="882" alt="Screenshot 2025-11-07 090601" src="https://github.com/user-attachments/assets/efd62c90-7382-4d30-b0ec-39a0733133c4" />
+
+<img width="1919" height="842" alt="Screenshot 2025-11-21 123352" src="https://github.com/user-attachments/assets/de2ac7fd-f746-4ef3-af3b-75340c082fe4" />
+
+<img width="1666" height="687" alt="Screenshot 2025-11-12 092600" src="https://github.com/user-attachments/assets/12924183-2f57-4e39-a620-286161e23804" />
+
+![IMG_20251127_135957](https://github.com/user-attachments/assets/2f669bae-cdf7-4701-bc5e-f44bb02f1704)
+
+![IMG_20251127_113723](https://github.com/user-attachments/assets/25c73853-5a75-437b-a1d5-a989a6c87adf)
+
+![IMG_20251114_091804](https://github.com/user-attachments/assets/9cf9014c-53ad-48fa-9b69-812e30cf563e)
+
+![IMG_20251121_101426](https://github.com/user-attachments/assets/59fb8746-e4e1-4aff-8d8d-2db06a47c389)
+
+![IMG_20251121_101430](https://github.com/user-attachments/assets/6e658473-c962-4aa4-9ca4-3e95cade5ffb)
+![IMG_20251126_110322](https://github.com/user-attachments/assets/efad9420-43c8-4f66-a0cb-39c25c3ff281)
+
+![IMG_20251126_110409](https://github.com/user-attachments/assets/6562482e-9ba3-4c3d-95d0-850b2981a36e)
+![IMG_20251126_114659](https://github.com/user-attachments/assets/d13daf4b-5761-4b1f-abae-6e58b6f8f08b)
+
+![IMG_20251126_114808](https://github.com/user-attachments/assets/10ff7652-c1df-48f3-a002-daba12b61e8e)
+![IMG_20251127_105852](https://github.com/user-attachments/assets/7a6db9a6-8982-48b0-9d05-2eb9207cb7e3)
